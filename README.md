@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Calendar
+
+A Next.js calendar application with internationalization support.
+
+## Tech Stack
+
+- **Framework**: Next.js 16.1.6 (App Router)
+- **React**: 19.2.3
+- **Styling**: Tailwind CSS 4.x
+- **Linting**: Biome 2.2.0
+- **Package Manager**: Bun
+- **i18n**: next-intl
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- [Bun](https://bun.sh/) installed
+
+### Development
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# Install dependencies
+bun install
+
+# Start development server
+bun run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build & Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+# Production build
+bun run build
+
+# Start production server
+bun run start
+```
+
+### Code Quality
+
+```bash
+# Run linter
+bun run lint
+
+# Format code
+bun run format
+
+# Type check
+bunx tsc --noEmit
+```
+
+## Project Structure
+
+```
+src/
+├── app/[locale]/     # Next.js App Router with i18n
+│   ├── layout.tsx    # Root layout
+│   └── page.tsx      # Home page
+├── components/       # React components
+│   ├── calendar-header.tsx
+│   ├── calendar-grid.tsx
+│   └── calendar-day.tsx
+├── i18n/            # Internationalization config
+│   ├── navigation.ts
+│   ├── request.ts
+│   └── routing.ts
+├── lib/             # Utilities
+│   └── holidays.ts
+├── data/            # Data files
+│   └── holidays.ts
+└── middleware.ts    # Next.js middleware
+```
+
+## Features
+
+- Calendar grid with month view
+- Holiday support
+- Internationalization (i18n)
+- Dark mode support
+- Responsive design
 
 ## Learn More
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- [Next.js Documentation](https://nextjs.org/docs)
+- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
+- [Biome Documentation](https://biomejs.dev/guides/)
+- [next-intl Documentation](https://next-intl.dev/)
 
 ## Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Check out the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
