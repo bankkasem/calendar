@@ -1,0 +1,50 @@
+{
+  "months": {
+    "january": "January",
+    "february": "February",
+    "march": "March",
+    "april": "April",
+    "may": "May",
+    "june": "June",
+    "july": "July",
+    "august": "August",
+    "september": "September",
+    "october": "October",
+    "november": "November",
+    "december": "December"
+  },
+  "days": {
+    "sun": "Sun",
+    "mon": "Mon",
+    "tue": "Tue",
+    "wed": "Wed",
+    "thu": "Thu",
+    "fri": "Fri",
+    "sat": "Sat"
+  },
+  "holidays": {
+    "newYear": "New Year's Day",
+    "chakri": "Chakri Memorial Day",
+    "labourDay": "Labour Day",
+    "coronation": "Coronation Day",
+    "queenSuthida": "Queen Suthida's Birthday",
+    "kingBirthday": "King's Birthday",
+    "queenMother": "Queen Mother's Birthday",
+    "kingBhumibolMemorial": "King Bhumibol Memorial Day",
+    "kingChulalongkorn": "King Chulalongkorn Day",
+    "kingBhumibolBirthday": "King Bhumibol's Birthday",
+    "constitution": "Constitution Day",
+    "newYearEve": "New Year's Eve",
+    "songkran": "Songkran",
+    "makhaBucha": "Makha Bucha",
+    "visakhaBucha": "Visakha Bucha",
+    "asalhaBucha": "Asalha Bucha",
+    "buddhistLent": "Buddhist Lent",
+    "observed": "(Observed)"
+  },
+  "ui": {
+    "today": "Today",
+    "previousMonth": "Previous month",
+    "nextMonth": "Next month"
+  }
+}
